@@ -1,0 +1,54 @@
+<resources>
+    <!-- Default screen margins -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+
+    <!-- Netflix/Apple TV style — large rounded corners everywhere -->
+    <dimen name="rounded_image_radius">12dp</dimen>
+    <dimen name="rounded_button_radius">8dp</dimen>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="dialog_corner_radius">24dp</dimen>
+    <dimen name="hero_corner_radius">0dp</dimen>
+    <dimen name="chip_corner_radius">20dp</dimen>
+
+    <dimen name="navbar_height">0dp</dimen>
+    <dimen name="result_padding">16dp</dimen>
+
+    <dimen name="loading_line_height">15dp</dimen>
+    <dimen name="loading_radius">8dp</dimen>
+    <dimen name="loading_margin">12dp</dimen>
+
+    <integer name="loading_time">1600</integer>
+
+    <dimen name="storage_radius">8dp</dimen>
+    <dimen name="navbar_width">0dp</dimen>
+
+    <!-- Bottom nav — slightly taller for comfortable touch -->
+    <dimen name="nav_view_height">68dp</dimen>
+    <dimen name="nav_rail_view_width">62dp</dimen>
+
+    <dimen name="download_size">50dp</dimen>
+    <dimen name="video_frame_width">1dp</dimen>
+
+    <dimen name="account_select_linear_item_size">100dp</dimen>
+    <dimen name="dialog_buttons_inset">6dp</dimen>
+
+    <!-- Progress indicators -->
+    <dimen name="home_poster_progress_size">52dp</dimen>
+    <dimen name="episode_progress_size">40dp</dimen>
+    <dimen name="continue_watching_progress_size">26dp</dimen>
+    <dimen name="circular_progress_thickness">3dp</dimen>
+    <dimen name="download_header_progress_size">35dp</dimen>
+
+    <!-- Netflix-style card dimensions -->
+    <dimen name="poster_card_width">118dp</dimen>
+    <dimen name="poster_card_height">176dp</dimen>
+    <dimen name="poster_card_margin">5dp</dimen>
+    <dimen name="section_title_size">16sp</dimen>
+    <dimen name="section_padding_horizontal">14dp</dimen>
+    <dimen name="section_padding_vertical">8dp</dimen>
+
+    <!-- Hero banner -->
+    <dimen name="hero_banner_height">520dp</dimen>
+    <dimen name="hero_button_corner">50dp</dimen>
+</resources>

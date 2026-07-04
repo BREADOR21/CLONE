@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Dark background for TV banner -->
+    <path
+        android:fillColor="#0D0D0D"
+        android:pathData="M0,0 L320,0 L320,180 L0,180 Z"/>
+
+    <!-- Orange accent bar on left -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M0,0 L6,0 L6,180 L0,180 Z"/>
+
+    <!-- T letter -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M30,50 L90,50 L90,65 L68,65 L68,130 L52,130 L52,65 L30,65 Z"/>
+
+    <!-- V letter left stroke -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M98,50 L116,50 L136,115 L118,115 Z"/>
+
+    <!-- V letter right stroke -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M172,50 L154,50 L134,115 L152,115 Z"/>
+
+    <!-- V letter bottom tip -->
+    <path
+        android:fillColor="#FF8C00"
+        android:pathData="M118,115 L135,138 L152,115 Z"/>
+
+    <!-- Separator dot -->
+    <path
+        android:fillColor="#FF8C00"
+        android:pathData="M186,90 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"/>
+
+    <!-- "TALHA" text as simple path block letters -->
+    <!-- T -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M200,72 L236,72 L236,79 L222,79 L222,108 L214,108 L214,79 L200,79 Z"/>
+    <!-- A -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M248,108 L256,72 L264,72 L272,108 L264,108 L261,96 L259,96 L256,108 Z M259,90 L261,90 L260,83 Z"/>
+    <!-- L -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M278,72 L286,72 L286,101 L300,101 L300,108 L278,108 Z"/>
+    <!-- H -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M306,72 L314,72 L314,87 L322,87 L322,72 L330,72 L330,108 L322,108 L322,94 L314,94 L314,108 L306,108 Z"/>
+    <!-- A -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M344,108 L352,72 L360,72 L368,108 L360,108 L357,96 L355,96 L352,108 Z M355,90 L357,90 L356,83 Z"/>
+
+    <!-- Orange underline accent -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M200,112 L368,112 L368,115 L200,115 Z"/>
+
+    <!-- TV subtitle text -->
+    <path
+        android:fillColor="#FF8C00"
+        android:pathData="M200,120 L368,120 L368,122 L200,122 Z"
+        android:strokeWidth="0.5"/>
+
+</vector>

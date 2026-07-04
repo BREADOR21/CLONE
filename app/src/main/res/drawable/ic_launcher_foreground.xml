@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer glow/shadow circle -->
+    <path
+        android:fillColor="#33FF6D00"
+        android:pathData="M54,10 C29.7,10 10,29.7 10,54 C10,78.3 29.7,98 54,98 C78.3,98 98,78.3 98,54 C98,29.7 78.3,10 54,10 Z"/>
+
+    <!-- Main dark circle background -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M54,14 C32,14 14,32 14,54 C14,76 32,94 54,94 C76,94 94,76 94,54 C94,32 76,14 54,14 Z"/>
+
+    <!-- Orange accent ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF6D00"
+        android:strokeWidth="2.5"
+        android:pathData="M54,17 C33.6,17 17,33.6 17,54 C17,74.4 33.6,91 54,91 C74.4,91 91,74.4 91,54 C91,33.6 74.4,17 54,17 Z"/>
+
+    <!-- Letter T - left vertical stroke -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M28,34 L52,34 L52,40 L43,40 L43,74 L37,74 L37,40 L28,40 Z"/>
+
+    <!-- Letter T - gradient highlight -->
+    <path
+        android:fillColor="#FF8C00"
+        android:pathData="M28,34 L52,34 L52,36.5 L28,36.5 Z"/>
+
+    <!-- Letter V left stroke -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M56,34 L63,34 L71,65 L63,65 Z"/>
+
+    <!-- Letter V right stroke -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M80,34 L80,34 L80,34 L73,65 L66,65 L74,34 Z"/>
+
+    <!-- Letter V bottom point -->
+    <path
+        android:fillColor="#FF8C00"
+        android:pathData="M63,65 L68,74 L73,65 Z"/>
+
+    <!-- Orange bottom bar accent -->
+    <path
+        android:fillColor="#FF6D00"
+        android:pathData="M30,78 L78,78 L78,81 Q54,85 30,81 Z"/>
+
+    <!-- Small orange dot accent -->
+    <path
+        android:fillColor="#FF8C00"
+        android:pathData="M54,84 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+
+</vector>
